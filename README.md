@@ -1,16 +1,15 @@
-## Hi there 👋
+# Adarsh Goswami
 
-<!--
-**adarshgoswamii/adarshgoswamii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science engineering graduate, SRM Institute of Science and Technology (2026). Full-stack development experience at Click Microsystem, with interests in backend engineering and applied AI.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [PoolBuy](https://github.com/adarshgoswamii/PoolBuy) — contributions to an OpenCart-based e-commerce application during my internship.
+- [GeoSenseDoc](https://github.com/adarshgoswamii/geosensedoc) — academic multilingual document intelligence project; source import pending.
+- [Gmail Cleaner](https://github.com/adarshgoswamii/gmail-cleaner) and [PlayWise](https://github.com/adarshgoswamii/playwise) — personal projects; repositories being organized.
+
+## Engineering interests
+
+Java, Python, PHP, JavaScript, SQL, REST APIs, relational databases and Docker. Currently exploring workflow orchestration and document-grounded retrieval.
+
+[LinkedIn](https://linkedin.com/in/adarsh-goswami-5442b6253)
