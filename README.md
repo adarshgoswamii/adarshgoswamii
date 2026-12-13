@@ -6,6 +6,7 @@ I’m a 2026 computer science graduate from SRM Institute of Science and Technol
 
 ## Open source
 
+- **JsonPath** · [Proposed a fix for mixed results in nested reads](https://github.com/json-path/JsonPath/pull/1100). Two regression tests show how reusing one compiled query can combine values from different documents.
 - **Vavr** · [Proposed a change to how multimaps group repeated keys](https://github.com/vavr-io/vavr/pull/3398) that avoids repeatedly copying immutable lists. The PR includes allocation measurements and tests for ordering, duplicates and custom comparators.
 - **Vavr** · Proposed fixes for [unnecessary evaluation of lazy streams](https://github.com/vavr-io/vavr/pull/3397) and [empty slice matching](https://github.com/vavr-io/vavr/pull/3396).
 - **The Algorithms Java** · [Merged documentation correction](https://github.com/TheAlgorithms/Java/pull/7808) on recursive binary search and stack space.
