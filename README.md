@@ -2,6 +2,16 @@
 
 I’m a 2026 computer science graduate from SRM Institute of Science and Technology, based in Lucknow, India. I’m looking for **Java backend engineering roles**.
 
+[Try FlowEngine](https://adarshgoswamii.github.io/flowengine/) to see which tasks can run in parallel. Start with the release workflow and complete the first task to unlock testing and building. [See the Java backend](https://github.com/adarshgoswamii/flowengine) · [Read the API benchmark](https://github.com/adarshgoswamii/flowengine/blob/main/benchmarks/README.md)
+
+## Open source
+
+- **Vavr** · [Proposed a change to how multimaps group repeated keys](https://github.com/vavr-io/vavr/pull/3398) that avoids repeatedly copying immutable lists. The PR includes allocation measurements and tests for ordering, duplicates and custom comparators.
+- **Vavr** · Proposed fixes for [unnecessary evaluation of lazy streams](https://github.com/vavr-io/vavr/pull/3397) and [empty slice matching](https://github.com/vavr-io/vavr/pull/3396).
+- **The Algorithms Java** · [Merged documentation correction](https://github.com/TheAlgorithms/Java/pull/7808) on recursive binary search and stack space.
+
+## Experience
+
 As a Full Stack Developer Intern at Click Microsystem (July 2026 – present), I work on product catalogs, search and checkout in [PoolBuy](https://github.com/adarshgoswamii/PoolBuy/blob/main/POOLBUY.md), an OpenCart marketplace built with PHP and MySQL.
 
 ## Selected projects
