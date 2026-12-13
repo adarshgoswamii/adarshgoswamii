@@ -8,8 +8,8 @@ As a Full Stack Developer Intern at Click Microsystem (July 2026 – present), I
 
 | Project | Engineering focus | Explore |
 | --- | --- | --- |
+| [FlowEngine](https://github.com/adarshgoswamii/flowengine) | Java 21 and Spring Boot workflow tracker. PostgreSQL stores progress, and per-run locks protect concurrent updates. | [Try the planner](https://adarshgoswamii.github.io/flowengine/) · [Run locally with Docker](https://github.com/adarshgoswamii/flowengine#run-with-docker) |
 | [PlayWise](https://github.com/adarshgoswamii/playwise) | Java playlist server with a balanced title index and a FIFO playback queue. Playback is simulated. | [Library tests](https://github.com/adarshgoswamii/playwise/tree/main/tests) |
 | [API Monitor](https://github.com/adarshgoswamii/api-monitor) | Node.js service that schedules HTTPS checks and stores latency and availability history in SQLite. | [Timeout and redirect tests](https://github.com/adarshgoswamii/api-monitor/blob/main/tests/probe.test.mjs) |
-| [FlowEngine](https://github.com/adarshgoswamii/flowengine) | Browser-based workflow planner that groups independent tasks into stages and reports dependency cycles. | [Scheduling algorithm](https://github.com/adarshgoswamii/flowengine/blob/main/graph.mjs) |
 
-[LinkedIn](https://linkedin.com/in/adarsh-goswami-5442b6253) · [Portfolio source](https://github.com/adarshgoswamii/portfolio)
+[LinkedIn](https://linkedin.com/in/adarsh-goswami-5442b6253) · [Portfolio](https://adarsh-portfolio-poolbuy.vercel.app/)
